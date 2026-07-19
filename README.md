@@ -4,6 +4,10 @@
 
 Full-stack **rebuild** of a hunting-team-matching platform: hunter profiles, unit-tag team pairing across **11 US states**, real-time chat and forums, map-based discovery, and **Stripe** checkout — replacing the prior WordPress / BuddyBoss stack.
 
+## Overview
+
+Solo full-stack rebuild of a hunting-team-matching platform: profiles, unit-tag pairing across 11 US states, realtime chat/forums, Mapbox discovery, Stripe checkout.
+
 ## Links
 
 - **Demo:** available on request (client deployment; not a public marketing URL)
@@ -13,13 +17,13 @@ Full-stack **rebuild** of a hunting-team-matching platform: hunter profiles, uni
 
 **Full-stack, solo rebuild** — React client + NestJS/Fastify API, realtime, maps, and payments.
 
-## What it does
+## Key Features
 
 - Hunter profiles and unit-tag team pairing (11 US states)
 - Real-time chat and forums (Socket.io)
 - Map-based discovery (Mapbox GL)
-- Stripe checkout for paid flows
-- Modern stack replacement for WordPress/BuddyBoss
+- Stripe checkout
+- Replaced WordPress/BuddyBoss stack
 
 ## Tech stack
 
@@ -29,6 +33,14 @@ Full-stack **rebuild** of a hunting-team-matching platform: hunter profiles, uni
 | Backend | NestJS, Fastify, Prisma, PostgreSQL |
 | Realtime | Socket.io |
 | Payments | Stripe |
+
+## Dependencies
+
+No installable source in this showcase. Product stack: React 19, TypeScript, NestJS, Fastify, Prisma, PostgreSQL, Socket.io, Mapbox GL, Stripe.
+
+## How to run locally
+
+Source is private (client). Demo available on request — there is nothing to run from this repo.
 
 ## Architecture (high level)
 
